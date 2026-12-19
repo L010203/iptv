@@ -131,5 +131,5 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/广西卫视.png" group-title="广西",广西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
-#EXTINF:-1 tvg-name="多安卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/多安卫视.png" group-title="青海",多安卫视
+#EXTINF:-1 tvg-name="安多卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/安多卫视.png" group-title="青海",安多卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANDUO/G_ANDUO.m3u8
