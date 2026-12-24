@@ -45,7 +45,7 @@ https://0472.org/hls/cgtnx.m3u8
 https://0472.org/hls/cgtna.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/浙江卫视.png" group-title="浙江",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-#EXTINF:-1 tvg-name="浙江钱江" tvg-logo="http://epg.myhone.dpdns.org/tv/浙江钱江.png" group-title="浙江",浙江钱江
+#EXTINF:-1 tvg-name="钱江都市" tvg-logo="http://epg.myhone.dpdns.org/tv/钱江都市.png" group-title="浙江",钱江都市
 http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江经济生活" tvg-logo="http://epg.myhone.dpdns.org/tv/浙江经济生活.png" group-title="浙江",浙江经济生活
 http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
@@ -61,8 +61,18 @@ http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
 http://ali-xwl.cztv.com/live/channel101080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江好易购" tvg-logo="http://epg.myhone.dpdns.org/tv/浙江好易购.png" group-title="浙江",浙江好易购
 http://ali-xwl.cztv.com/live/channel111080Plxw.m3u8
-#EXTINF:-1 tvg-name="浙江之江记录" tvg-logo="http://epg.myhone.dpdns.org/tv/浙江之江记录.png" group-title="浙江",浙江之江记录
+#EXTINF:-1 tvg-name="之江记录" tvg-logo="http://epg.myhone.dpdns.org/tv/之江记录.png" group-title="浙江",之江记录
 http://ali-xwl.cztv.com/live/channel121080Plxw.m3u8
+#EXTINF:-1 tvg-name="杭州综合" tvg-logo="http://epg.myhone.dpdns.org/tv/杭州综合.png" group-title="杭州",杭州综合
+http://139.196.27.61:8090/proxy/hangzhou-general.m3u8
+#EXTINF:-1 tvg-name="杭州明珠" tvg-logo="http://epg.myhone.dpdns.org/tv/杭州明珠.png" group-title="杭州",杭州明珠
+http://139.196.27.61:8090/proxy/hangzhou-pearl.m3u8
+#EXTINF:-1 tvg-name="杭州生活" tvg-logo="http://epg.myhone.dpdns.org/tv/杭州生活.png" group-title="杭州",杭州生活
+http://139.196.27.61:8090/proxy/hangzhou-life.m3u8
+#EXTINF:-1 tvg-name="杭州影视" tvg-logo="http://epg.myhone.dpdns.org/tv/杭州影视.png" group-title="杭州",杭州影视
+http://139.196.27.61:8090/proxy/hangzhou-film.m3u8
+#EXTINF:-1 tvg-name="杭州少儿" tvg-logo="http://epg.myhone.dpdns.org/tv/杭州少儿.png" group-title="杭州",杭州少儿
+http://139.196.27.61:8090/proxy/hangzhou-youth.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/黑龙江卫视.png" group-title="黑龙江",黑龙江卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/广东卫视.png" group-title="广东",广东卫视
@@ -127,6 +137,10 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/东南卫视.png" group-title="福建",东南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
+#EXTINF:-1 tvg-name="泉州新闻" tvg-logo="http://epg.myhone.dpdns.org/tv/泉州新闻.png" group-title="福建",泉州新闻
+http://139.196.27.61:8090/proxy/quanzhou-news-tv.m3u8
+#EXTINF:-1 tvg-name="泉州闽南语" tvg-logo="http://epg.myhone.dpdns.org/tv/泉州闽南语.png" group-title="福建",泉州闽南语
+http://139.196.27.61:8090/proxy/quanzhou-minnan-tv.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/甘肃卫视.png" group-title="甘肃",甘肃卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="http://epg.myhone.dpdns.org/tv/广西卫视.png" group-title="广西",广西卫视
